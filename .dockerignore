@@ -1,0 +1,8 @@
+node_modules
+data
+dataset
+.git
+test
+eval
+*.zip
+backup-*.tar.gz

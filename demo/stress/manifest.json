@@ -1,0 +1,2045 @@
+[
+ {
+  "file": "bl-clean150.png",
+  "doc": "bl",
+  "variant": "clean150",
+  "note": "a clean scan at 150 dpi",
+  "type": "bill_of_lading",
+  "truth": [
+   {
+    "key": "bl_number",
+    "expected": "LSOL2026MBA04517",
+    "mode": "text"
+   },
+   {
+    "key": "booking",
+    "expected": "BKG88213047",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "notify_party",
+    "expected": "Nordic Freight Agents",
+    "mode": "text"
+   },
+   {
+    "key": "vessel",
+    "expected": "MV LAKE VICTORIA",
+    "mode": "text"
+   },
+   {
+    "key": "voyage",
+    "expected": "026E",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_loading",
+    "expected": "Mombasa",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_discharge",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_receipt",
+    "expected": "Kampala ICD",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_delivery",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "date_of_issue",
+    "expected": "2026-03-12",
+    "mode": "text"
+   },
+   {
+    "key": "shipped_on_board",
+    "expected": "2026-03-14",
+    "mode": "text"
+   },
+   {
+    "key": "carrier",
+    "expected": "Lakeshore Ocean Lines",
+    "mode": "text"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.seal",
+    "expected": "SL-100200",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.seal",
+    "expected": "SL-100201",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "bl-skew3.png",
+  "doc": "bl",
+  "variant": "skew3",
+  "note": "scanned 3 degrees crooked",
+  "type": "bill_of_lading",
+  "truth": [
+   {
+    "key": "bl_number",
+    "expected": "LSOL2026MBA04517",
+    "mode": "text"
+   },
+   {
+    "key": "booking",
+    "expected": "BKG88213047",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "notify_party",
+    "expected": "Nordic Freight Agents",
+    "mode": "text"
+   },
+   {
+    "key": "vessel",
+    "expected": "MV LAKE VICTORIA",
+    "mode": "text"
+   },
+   {
+    "key": "voyage",
+    "expected": "026E",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_loading",
+    "expected": "Mombasa",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_discharge",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_receipt",
+    "expected": "Kampala ICD",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_delivery",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "date_of_issue",
+    "expected": "2026-03-12",
+    "mode": "text"
+   },
+   {
+    "key": "shipped_on_board",
+    "expected": "2026-03-14",
+    "mode": "text"
+   },
+   {
+    "key": "carrier",
+    "expected": "Lakeshore Ocean Lines",
+    "mode": "text"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.seal",
+    "expected": "SL-100200",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.seal",
+    "expected": "SL-100201",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "bl-skew6.png",
+  "doc": "bl",
+  "variant": "skew6",
+  "note": "scanned 6 degrees crooked",
+  "type": "bill_of_lading",
+  "truth": [
+   {
+    "key": "bl_number",
+    "expected": "LSOL2026MBA04517",
+    "mode": "text"
+   },
+   {
+    "key": "booking",
+    "expected": "BKG88213047",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "notify_party",
+    "expected": "Nordic Freight Agents",
+    "mode": "text"
+   },
+   {
+    "key": "vessel",
+    "expected": "MV LAKE VICTORIA",
+    "mode": "text"
+   },
+   {
+    "key": "voyage",
+    "expected": "026E",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_loading",
+    "expected": "Mombasa",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_discharge",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_receipt",
+    "expected": "Kampala ICD",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_delivery",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "date_of_issue",
+    "expected": "2026-03-12",
+    "mode": "text"
+   },
+   {
+    "key": "shipped_on_board",
+    "expected": "2026-03-14",
+    "mode": "text"
+   },
+   {
+    "key": "carrier",
+    "expected": "Lakeshore Ocean Lines",
+    "mode": "text"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.seal",
+    "expected": "SL-100200",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.seal",
+    "expected": "SL-100201",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "bl-rot90.png",
+  "doc": "bl",
+  "variant": "rot90",
+  "note": "sideways (turned 90 degrees, no flag)",
+  "type": "bill_of_lading",
+  "truth": [
+   {
+    "key": "bl_number",
+    "expected": "LSOL2026MBA04517",
+    "mode": "text"
+   },
+   {
+    "key": "booking",
+    "expected": "BKG88213047",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "notify_party",
+    "expected": "Nordic Freight Agents",
+    "mode": "text"
+   },
+   {
+    "key": "vessel",
+    "expected": "MV LAKE VICTORIA",
+    "mode": "text"
+   },
+   {
+    "key": "voyage",
+    "expected": "026E",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_loading",
+    "expected": "Mombasa",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_discharge",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_receipt",
+    "expected": "Kampala ICD",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_delivery",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "date_of_issue",
+    "expected": "2026-03-12",
+    "mode": "text"
+   },
+   {
+    "key": "shipped_on_board",
+    "expected": "2026-03-14",
+    "mode": "text"
+   },
+   {
+    "key": "carrier",
+    "expected": "Lakeshore Ocean Lines",
+    "mode": "text"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.seal",
+    "expected": "SL-100200",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.seal",
+    "expected": "SL-100201",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "bl-rot180.png",
+  "doc": "bl",
+  "variant": "rot180",
+  "note": "upside down",
+  "type": "bill_of_lading",
+  "truth": [
+   {
+    "key": "bl_number",
+    "expected": "LSOL2026MBA04517",
+    "mode": "text"
+   },
+   {
+    "key": "booking",
+    "expected": "BKG88213047",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "notify_party",
+    "expected": "Nordic Freight Agents",
+    "mode": "text"
+   },
+   {
+    "key": "vessel",
+    "expected": "MV LAKE VICTORIA",
+    "mode": "text"
+   },
+   {
+    "key": "voyage",
+    "expected": "026E",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_loading",
+    "expected": "Mombasa",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_discharge",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_receipt",
+    "expected": "Kampala ICD",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_delivery",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "date_of_issue",
+    "expected": "2026-03-12",
+    "mode": "text"
+   },
+   {
+    "key": "shipped_on_board",
+    "expected": "2026-03-14",
+    "mode": "text"
+   },
+   {
+    "key": "carrier",
+    "expected": "Lakeshore Ocean Lines",
+    "mode": "text"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.seal",
+    "expected": "SL-100200",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.seal",
+    "expected": "SL-100201",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "bl-exif6.jpg",
+  "doc": "bl",
+  "variant": "exif6",
+  "note": "phone photo: pixels sideways, rotation flag set",
+  "type": "bill_of_lading",
+  "truth": [
+   {
+    "key": "bl_number",
+    "expected": "LSOL2026MBA04517",
+    "mode": "text"
+   },
+   {
+    "key": "booking",
+    "expected": "BKG88213047",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "notify_party",
+    "expected": "Nordic Freight Agents",
+    "mode": "text"
+   },
+   {
+    "key": "vessel",
+    "expected": "MV LAKE VICTORIA",
+    "mode": "text"
+   },
+   {
+    "key": "voyage",
+    "expected": "026E",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_loading",
+    "expected": "Mombasa",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_discharge",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_receipt",
+    "expected": "Kampala ICD",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_delivery",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "date_of_issue",
+    "expected": "2026-03-12",
+    "mode": "text"
+   },
+   {
+    "key": "shipped_on_board",
+    "expected": "2026-03-14",
+    "mode": "text"
+   },
+   {
+    "key": "carrier",
+    "expected": "Lakeshore Ocean Lines",
+    "mode": "text"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.seal",
+    "expected": "SL-100200",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.seal",
+    "expected": "SL-100201",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "bl-whatsapp.jpg",
+  "doc": "bl",
+  "variant": "whatsapp",
+  "note": "WhatsApp-style: 1100 px wide, heavy compression",
+  "type": "bill_of_lading",
+  "truth": [
+   {
+    "key": "bl_number",
+    "expected": "LSOL2026MBA04517",
+    "mode": "text"
+   },
+   {
+    "key": "booking",
+    "expected": "BKG88213047",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "notify_party",
+    "expected": "Nordic Freight Agents",
+    "mode": "text"
+   },
+   {
+    "key": "vessel",
+    "expected": "MV LAKE VICTORIA",
+    "mode": "text"
+   },
+   {
+    "key": "voyage",
+    "expected": "026E",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_loading",
+    "expected": "Mombasa",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_discharge",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_receipt",
+    "expected": "Kampala ICD",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_delivery",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "date_of_issue",
+    "expected": "2026-03-12",
+    "mode": "text"
+   },
+   {
+    "key": "shipped_on_board",
+    "expected": "2026-03-14",
+    "mode": "text"
+   },
+   {
+    "key": "carrier",
+    "expected": "Lakeshore Ocean Lines",
+    "mode": "text"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.seal",
+    "expected": "SL-100200",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.seal",
+    "expected": "SL-100201",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "bl-phone.jpg",
+  "doc": "bl",
+  "variant": "phone",
+  "note": "phone photo: slight perspective, shadow, noise, blur",
+  "type": "bill_of_lading",
+  "truth": [
+   {
+    "key": "bl_number",
+    "expected": "LSOL2026MBA04517",
+    "mode": "text"
+   },
+   {
+    "key": "booking",
+    "expected": "BKG88213047",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "notify_party",
+    "expected": "Nordic Freight Agents",
+    "mode": "text"
+   },
+   {
+    "key": "vessel",
+    "expected": "MV LAKE VICTORIA",
+    "mode": "text"
+   },
+   {
+    "key": "voyage",
+    "expected": "026E",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_loading",
+    "expected": "Mombasa",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_discharge",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_receipt",
+    "expected": "Kampala ICD",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_delivery",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "date_of_issue",
+    "expected": "2026-03-12",
+    "mode": "text"
+   },
+   {
+    "key": "shipped_on_board",
+    "expected": "2026-03-14",
+    "mode": "text"
+   },
+   {
+    "key": "carrier",
+    "expected": "Lakeshore Ocean Lines",
+    "mode": "text"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.seal",
+    "expected": "SL-100200",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.seal",
+    "expected": "SL-100201",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "bl-faded.jpg",
+  "doc": "bl",
+  "variant": "faded",
+  "note": "faded print, soft focus",
+  "type": "bill_of_lading",
+  "truth": [
+   {
+    "key": "bl_number",
+    "expected": "LSOL2026MBA04517",
+    "mode": "text"
+   },
+   {
+    "key": "booking",
+    "expected": "BKG88213047",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "notify_party",
+    "expected": "Nordic Freight Agents",
+    "mode": "text"
+   },
+   {
+    "key": "vessel",
+    "expected": "MV LAKE VICTORIA",
+    "mode": "text"
+   },
+   {
+    "key": "voyage",
+    "expected": "026E",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_loading",
+    "expected": "Mombasa",
+    "mode": "text"
+   },
+   {
+    "key": "port_of_discharge",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_receipt",
+    "expected": "Kampala ICD",
+    "mode": "text"
+   },
+   {
+    "key": "place_of_delivery",
+    "expected": "Hamburg",
+    "mode": "text"
+   },
+   {
+    "key": "date_of_issue",
+    "expected": "2026-03-12",
+    "mode": "text"
+   },
+   {
+    "key": "shipped_on_board",
+    "expected": "2026-03-14",
+    "mode": "text"
+   },
+   {
+    "key": "carrier",
+    "expected": "Lakeshore Ocean Lines",
+    "mode": "text"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.seal",
+    "expected": "SL-100200",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.seal",
+    "expected": "SL-100201",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19200,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "invoice-clean150.png",
+  "doc": "invoice",
+  "variant": "clean150",
+  "note": "a clean scan at 150 dpi",
+  "type": "invoice",
+  "truth": [
+   {
+    "key": "invoice_number",
+    "expected": "INV-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "invoice_date",
+    "expected": "2026-03-10",
+    "mode": "text"
+   },
+   {
+    "key": "seller",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "buyer",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total",
+    "expected": 198400,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "invoice-skew3.png",
+  "doc": "invoice",
+  "variant": "skew3",
+  "note": "scanned 3 degrees crooked",
+  "type": "invoice",
+  "truth": [
+   {
+    "key": "invoice_number",
+    "expected": "INV-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "invoice_date",
+    "expected": "2026-03-10",
+    "mode": "text"
+   },
+   {
+    "key": "seller",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "buyer",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total",
+    "expected": 198400,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "invoice-skew6.png",
+  "doc": "invoice",
+  "variant": "skew6",
+  "note": "scanned 6 degrees crooked",
+  "type": "invoice",
+  "truth": [
+   {
+    "key": "invoice_number",
+    "expected": "INV-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "invoice_date",
+    "expected": "2026-03-10",
+    "mode": "text"
+   },
+   {
+    "key": "seller",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "buyer",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total",
+    "expected": 198400,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "invoice-rot90.png",
+  "doc": "invoice",
+  "variant": "rot90",
+  "note": "sideways (turned 90 degrees, no flag)",
+  "type": "invoice",
+  "truth": [
+   {
+    "key": "invoice_number",
+    "expected": "INV-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "invoice_date",
+    "expected": "2026-03-10",
+    "mode": "text"
+   },
+   {
+    "key": "seller",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "buyer",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total",
+    "expected": 198400,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "invoice-rot180.png",
+  "doc": "invoice",
+  "variant": "rot180",
+  "note": "upside down",
+  "type": "invoice",
+  "truth": [
+   {
+    "key": "invoice_number",
+    "expected": "INV-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "invoice_date",
+    "expected": "2026-03-10",
+    "mode": "text"
+   },
+   {
+    "key": "seller",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "buyer",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total",
+    "expected": 198400,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "invoice-exif6.jpg",
+  "doc": "invoice",
+  "variant": "exif6",
+  "note": "phone photo: pixels sideways, rotation flag set",
+  "type": "invoice",
+  "truth": [
+   {
+    "key": "invoice_number",
+    "expected": "INV-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "invoice_date",
+    "expected": "2026-03-10",
+    "mode": "text"
+   },
+   {
+    "key": "seller",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "buyer",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total",
+    "expected": 198400,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "invoice-whatsapp.jpg",
+  "doc": "invoice",
+  "variant": "whatsapp",
+  "note": "WhatsApp-style: 1100 px wide, heavy compression",
+  "type": "invoice",
+  "truth": [
+   {
+    "key": "invoice_number",
+    "expected": "INV-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "invoice_date",
+    "expected": "2026-03-10",
+    "mode": "text"
+   },
+   {
+    "key": "seller",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "buyer",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total",
+    "expected": 198400,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "invoice-phone.jpg",
+  "doc": "invoice",
+  "variant": "phone",
+  "note": "phone photo: slight perspective, shadow, noise, blur",
+  "type": "invoice",
+  "truth": [
+   {
+    "key": "invoice_number",
+    "expected": "INV-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "invoice_date",
+    "expected": "2026-03-10",
+    "mode": "text"
+   },
+   {
+    "key": "seller",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "buyer",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total",
+    "expected": 198400,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "invoice-faded.jpg",
+  "doc": "invoice",
+  "variant": "faded",
+  "note": "faded print, soft focus",
+  "type": "invoice",
+  "truth": [
+   {
+    "key": "invoice_number",
+    "expected": "INV-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "invoice_date",
+    "expected": "2026-03-10",
+    "mode": "text"
+   },
+   {
+    "key": "seller",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "buyer",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total",
+    "expected": 198400,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "packing-clean150.png",
+  "doc": "packing",
+  "variant": "clean150",
+  "note": "a clean scan at 150 dpi",
+  "type": "packing_list",
+  "truth": [
+   {
+    "key": "pl_number",
+    "expected": "PL-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total_packages",
+    "expected": 640,
+    "mode": "num"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38912,
+    "mode": "num"
+   },
+   {
+    "key": "net_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "packing-skew3.png",
+  "doc": "packing",
+  "variant": "skew3",
+  "note": "scanned 3 degrees crooked",
+  "type": "packing_list",
+  "truth": [
+   {
+    "key": "pl_number",
+    "expected": "PL-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total_packages",
+    "expected": 640,
+    "mode": "num"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38912,
+    "mode": "num"
+   },
+   {
+    "key": "net_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "packing-skew6.png",
+  "doc": "packing",
+  "variant": "skew6",
+  "note": "scanned 6 degrees crooked",
+  "type": "packing_list",
+  "truth": [
+   {
+    "key": "pl_number",
+    "expected": "PL-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total_packages",
+    "expected": 640,
+    "mode": "num"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38912,
+    "mode": "num"
+   },
+   {
+    "key": "net_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "packing-rot90.png",
+  "doc": "packing",
+  "variant": "rot90",
+  "note": "sideways (turned 90 degrees, no flag)",
+  "type": "packing_list",
+  "truth": [
+   {
+    "key": "pl_number",
+    "expected": "PL-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total_packages",
+    "expected": 640,
+    "mode": "num"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38912,
+    "mode": "num"
+   },
+   {
+    "key": "net_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "packing-rot180.png",
+  "doc": "packing",
+  "variant": "rot180",
+  "note": "upside down",
+  "type": "packing_list",
+  "truth": [
+   {
+    "key": "pl_number",
+    "expected": "PL-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total_packages",
+    "expected": 640,
+    "mode": "num"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38912,
+    "mode": "num"
+   },
+   {
+    "key": "net_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "packing-exif6.jpg",
+  "doc": "packing",
+  "variant": "exif6",
+  "note": "phone photo: pixels sideways, rotation flag set",
+  "type": "packing_list",
+  "truth": [
+   {
+    "key": "pl_number",
+    "expected": "PL-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total_packages",
+    "expected": 640,
+    "mode": "num"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38912,
+    "mode": "num"
+   },
+   {
+    "key": "net_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "packing-whatsapp.jpg",
+  "doc": "packing",
+  "variant": "whatsapp",
+  "note": "WhatsApp-style: 1100 px wide, heavy compression",
+  "type": "packing_list",
+  "truth": [
+   {
+    "key": "pl_number",
+    "expected": "PL-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total_packages",
+    "expected": 640,
+    "mode": "num"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38912,
+    "mode": "num"
+   },
+   {
+    "key": "net_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "packing-phone.jpg",
+  "doc": "packing",
+  "variant": "phone",
+  "note": "phone photo: slight perspective, shadow, noise, blur",
+  "type": "packing_list",
+  "truth": [
+   {
+    "key": "pl_number",
+    "expected": "PL-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total_packages",
+    "expected": 640,
+    "mode": "num"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38912,
+    "mode": "num"
+   },
+   {
+    "key": "net_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   }
+  ]
+ },
+ {
+  "file": "packing-faded.jpg",
+  "doc": "packing",
+  "variant": "faded",
+  "note": "faded print, soft focus",
+  "type": "packing_list",
+  "truth": [
+   {
+    "key": "pl_number",
+    "expected": "PL-2026-0412",
+    "mode": "text"
+   },
+   {
+    "key": "shipper",
+    "expected": "Kampala Coffee Exporters Ltd",
+    "mode": "text"
+   },
+   {
+    "key": "consignee",
+    "expected": "Hamburg Roasting GmbH",
+    "mode": "text"
+   },
+   {
+    "key": "total_packages",
+    "expected": 640,
+    "mode": "num"
+   },
+   {
+    "key": "gross_weight",
+    "expected": 38912,
+    "mode": "num"
+   },
+   {
+    "key": "net_weight",
+    "expected": 38400,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.number",
+    "expected": "CSQU3054383",
+    "mode": "text"
+   },
+   {
+    "key": "container.2.number",
+    "expected": "MSKU3881107",
+    "mode": "text"
+   },
+   {
+    "key": "container.1.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.1.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.packages",
+    "expected": 320,
+    "mode": "num"
+   },
+   {
+    "key": "container.2.gross_weight",
+    "expected": 19456,
+    "mode": "num"
+   }
+  ]
+ }
+]

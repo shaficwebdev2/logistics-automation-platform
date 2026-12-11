@@ -1,0 +1,17 @@
+{
+  "name": "logistics-intake",
+  "version": "0.6.0",
+  "private": true,
+  "description": "Document intake and extraction for one logistics client",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "users": "node scripts/users.js",
+    "backup": "node scripts/backup.js",
+    "purge": "node scripts/purge.js",
+    "check": "node scripts/check.js",
+    "catalog": "node scripts/catalog.js dataset data/catalog.csv",
+    "eval": "node eval/run.js dataset",
+    "test": "node --test test/*.test.js"
+  }
+}

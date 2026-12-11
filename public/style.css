@@ -1,0 +1,146 @@
+:root {
+  --bg: #f5f6f8; --card: #ffffff; --text: #1b2430; --muted: #667085; --line: #dfe3ea;
+  --accent: #2563eb; --ok: #15803d; --warn: #b45309; --bad: #b91c1c; --resolved: #6d28d9;
+  --radius: 10px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--bg); }
+a { color: var(--accent); }
+/* A visible ring for keyboard users on every control (the mouse and touch do not show it). */
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+/* The real file input is hidden, so the visible drop box shows its focus (the input comes first in the page). */
+#file-input:focus-visible + .drop { outline: 3px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.muted { color: var(--muted); }
+.topbar { display: flex; align-items: center; gap: 10px; padding: 12px 16px; background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+.who { margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.login { max-width: 360px; margin: 40px auto; display: grid; gap: 12px; background: var(--card); padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); }
+.login label { display: grid; gap: 4px; font-weight: 600; font-size: 13px; }
+.login input { font: inherit; padding: 9px 10px; border: 1px solid var(--line); border-radius: 8px; }
+.brand { font-weight: 700; color: var(--text); text-decoration: none; font-size: 17px; }
+.tag { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: #e8efff; color: #1d4ed8; font-weight: 600; }
+.app { max-width: 1200px; margin: 0 auto; padding: 16px; }
+h1 { font-size: 22px; margin: 4px 0 14px; }
+h2 { font-size: 16px; margin: 0; }
+h3 { font-size: 13px; margin: 18px 0 8px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 14px; }
+.tile { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+.tile .num { font-size: 26px; font-weight: 700; }
+.tile .sub { font-size: 12px; color: var(--muted); }
+
+.drop { display: flex; flex-direction: column; gap: 4px; align-items: center; justify-content: center; text-align: center; padding: 22px; border: 2px dashed #b9c3d6; border-radius: var(--radius); background: var(--card); cursor: pointer; }
+.drop.over { border-color: var(--accent); background: #eef4ff; }
+.uploads { margin: 10px 0; display: grid; gap: 6px; }
+.upload-row { display: flex; justify-content: space-between; gap: 12px; padding: 8px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+.error { color: var(--bad); }
+
+.list-head { display: flex; justify-content: space-between; align-items: center; margin: 22px 0 10px; gap: 10px; flex-wrap: wrap; }
+.doc-list { display: grid; gap: 8px; }
+.doc-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--text); flex-wrap: wrap; }
+.doc-row:hover { border-color: var(--accent); }
+.doc-row .name { font-weight: 600; overflow-wrap: anywhere; } /* wraps at hyphens first; never splits ".pdf" in two */
+.doc-row .meta { font-size: 12px; color: var(--muted); }
+
+/* Chip text colours are chosen to reach at least 4.5:1 on their own background (a test checks this). */
+.chip { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: #eef0f4; color: #4a5565; white-space: nowrap; }
+.chip.fast { background: #e3f6ea; color: #146c37; }
+.chip.deep { background: #fdf0dc; color: #92400e; }
+.chip.approved { background: #ece6fb; color: var(--resolved); }
+.chip.processing { background: #e8efff; color: #1d4ed8; }
+.chip.failed { background: #fde7e7; color: var(--bad); }
+
+.button { display: inline-block; font: inherit; font-weight: 600; padding: 9px 14px; border-radius: 8px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; text-decoration: none; }
+.button.secondary { background: #fff; color: var(--accent); }
+.button.small { padding: 5px 10px; font-size: 13px; }
+.button:disabled { opacity: .5; cursor: not-allowed; }
+
+.detail-head { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-bottom: 10px; }
+.detail-head h1 { margin: 0; overflow-wrap: anywhere; flex: 1 1 260px; }
+.detail-head select { font: inherit; padding: 7px 8px; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+.banner { padding: 10px 14px; border-radius: 8px; background: #fde7e7; color: var(--bad); margin-bottom: 10px; }
+.banner:empty { display: none; }
+.notice { padding: 10px 14px; border-radius: 8px; background: #fdf0dc; color: #7a3d05; margin-bottom: 10px; }
+.notice ul { margin: 6px 0 0; padding-left: 18px; }
+.approved-note { padding: 10px 14px; border-radius: 8px; background: #ece6fb; color: var(--resolved); margin-bottom: 10px; word-break: break-all; }
+
+.split { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.viewer { position: sticky; top: 56px; }
+.page-tabs { display: flex; gap: 6px; margin-bottom: 8px; flex-wrap: wrap; }
+.tab { font: inherit; padding: 4px 10px; border-radius: 8px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+.tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+.zoom { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.note { margin: 0 0 8px; font-size: 13px; }
+.page-scroll { overflow: auto; max-height: calc(100vh - 170px); border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.page-wrap { position: relative; }
+.page-wrap img { display: block; width: 100%; height: auto; }
+.box { position: absolute; border: 2px solid var(--accent); background: rgba(37, 99, 235, .18); border-radius: 3px; pointer-events: none; }
+
+.group { margin-bottom: 6px; }
+.field { --c: var(--muted); background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; }
+.field.active { box-shadow: 0 0 0 2px rgba(37, 99, 235, .35); }
+.field.status-verified { --c: var(--ok); }
+.field.status-confirm { --c: var(--accent); }
+.field.status-review { --c: var(--warn); }
+.field.status-missing { --c: var(--bad); }
+.field.status-resolved { --c: var(--resolved); }
+.field-head { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; margin-bottom: 6px; }
+.field-head .label { font-weight: 600; }
+.field-head .status { font-size: 12px; font-weight: 600; color: var(--c); white-space: nowrap; }
+.field input[type="text"], .field textarea { width: 100%; font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+.field textarea { resize: vertical; }
+.field input:disabled, .field textarea:disabled { background: #f3f4f6; color: var(--text); }
+.reason-text { font-size: 13px; color: var(--muted); margin-top: 6px; }
+.row-error { font-size: 13px; color: var(--bad); margin-top: 6px; }
+.row-actions { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.reason { margin-top: 8px; }
+.alts { margin-top: 8px; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.alts button { font: inherit; font-size: 13px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+
+/* Pinned review bar: progress, Next issue and Approve stay in reach while the fields scroll. */
+.review-bar { position: sticky; bottom: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; justify-content: space-between;
+  margin-top: 16px; padding: 10px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 -4px 14px rgba(15, 23, 42, .08); }
+.review-bar[hidden] { display: none; }
+.review-bar .progress { flex: 1 1 200px; min-width: 0; }
+.progress-text { font-weight: 600; }
+.review-bar progress { display: block; width: 100%; max-width: 320px; height: 8px; margin-top: 4px; accent-color: var(--ok); }
+.status-line { font-size: 13px; color: var(--muted); min-height: 1em; }
+.status-line:empty { display: none; }
+.review-bar .button { white-space: nowrap; }
+
+.filter { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+.empty { background: var(--card); border: 1px dashed var(--line); border-radius: 10px; padding: 24px 18px; text-align: center; }
+.empty p { margin: 6px auto 0; max-width: 44ch; }
+
+.field input[type="text"], .field textarea { font-variant-numeric: tabular-nums; }
+
+/* A field reached with Tab or "Next issue" must not end up behind the pinned page or the bar (WCAG 2.2, Focus Not Obscured). */
+html { scroll-padding-top: 72px; scroll-padding-bottom: calc(var(--bar-height, 64px) + 24px); }
+
+/* Anyone who has asked their device for less motion gets none. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+.audit { margin-top: 20px; }
+.audit-row { font-size: 13px; padding: 6px 0; border-bottom: 1px solid var(--line); color: var(--muted); }
+
+/* On a phone the page stays pinned under the top bar while the fields scroll beneath it, so the
+   highlighted evidence is still in view when a field is tapped or edited (manual section 15). */
+@media (max-width: 900px) {
+  /* Fingers need about 44 px (the desktop sizes are mouse sizes). */
+  .button, .button.small, .tab, .alts button, .detail-head select, .field input[type="text"] { min-height: 44px; }
+  .zoom .button { min-width: 44px; }
+  .split { grid-template-columns: 1fr; }
+  .viewer { position: sticky; top: 49px; z-index: 4; background: var(--bg); padding: 6px 0; margin: 0 -2px; }
+  .page-scroll { max-height: 34vh; }
+  /* On a phone the pinned page takes the top of the screen, so keep focused fields clear of it. */
+  html { scroll-padding-top: calc(49px + var(--viewer-height, calc(34vh + 96px)) + 16px); }
+  /* A compact bar: the progress on one line, then Next issue and Approve side by side. */
+  .review-bar { padding: 8px 12px; gap: 6px 10px; }
+  .review-bar .progress { flex-basis: 100%; }
+  .review-bar .button { flex: 0 0 auto; }
+  .review-bar .button:last-child { flex: 1 1 0; min-width: 0; }
+}

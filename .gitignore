@@ -1,0 +1,6 @@
+node_modules/
+.env
+# The test dataset has mixed licenses (one source states none). Never commit it.
+dataset/
+# Uploaded documents and their extracted data. Never commit client documents.
+data/store/

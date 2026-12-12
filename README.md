@@ -59,7 +59,7 @@ By damage type, v0.6.0 reads 95% of fields on a clean scan, sideways, upside-dow
 - **Bug fixed:** if an approval or a save was refused (for example, someone else changed the document), the message was written and then wiped by the redraw, so nothing explained why. It now stays.
 - 27 new tests (237 in total); the new screen tests fail on the v0.5.2 screen. `EXTRACTOR_VERSION` is now `rules-0.4`.
 
-**Not verified:** real client documents; a real phone or Safari (only headless Chromium); the accuracy table below (still `rules-0.1`); Docker (the `Dockerfile` does not install ImageMagick yet: add `imagemagick` to its `apt-get install` line once you agree, otherwise a hosted copy runs without photo preparation). One existing test (`kill -9 while a document is being read`) fails about one run in three: it is a test-timing problem with a leftover OCR process after a forced kill, present before v0.6.0, and normal stops are not affected.
+**Not verified:** real client documents; a real phone or Safari (only headless Chromium); the accuracy table below (still `rules-0.1`); Docker (the `Dockerfile` now installs ImageMagick and has an entry point for Render, but the image has still never been built; see `docs/DEPLOY-RENDER.md`). One existing test (`kill -9 while a document is being read`) fails about one run in three: it is a test-timing problem with a leftover OCR process after a forced kill, present before v0.6.0, and normal stops are not affected.
 
 ## What v0.5.2 changed (a consistency pass the morning of a client demo)
 - **Classifier:** a long file (4 or more pages, or over 1,500 words) with no title in its opening words is no longer called a bill of lading, invoice or packing list just because it uses their words. It goes to a person ("type not recognised"). Found by feeding the build manual itself to the app: part 1 was classed as a bill of lading with "high" confidence. A real document that names itself still classifies however long its terms run. `EXTRACTOR_VERSION` is now `rules-0.3`.
@@ -102,6 +102,7 @@ Settings (environment variables, all optional):
 - `READ_CONCURRENCY` (default 1: documents read at once), `UPLOADS_PER_MINUTE` (30), `WRITES_PER_MINUTE` (240)
 - `TRUST_PROXY=1` when behind a reverse proxy (uses X-Forwarded-For and X-Forwarded-Proto)
 - `HOST` (default 127.0.0.1). Any other host is refused until at least one user exists (see Accounts).
+- `ADMIN_EMAIL`, `ADMIN_PASSWORD`: for hosts with no terminal (Render). The Docker entry point runs `scripts/bootstrap-admin.js`, which creates that admin **only when there are no users at all**; once any user exists both are ignored. Remove `ADMIN_PASSWORD` from the host after the first sign-in.
 - Uploaded documents and users live in `DATA_DIR`; never commit it. (`DEMO_PASSWORD` from v0.2/v0.3 is gone: accounts replace it.)
 
 ## Accounts (v0.4)
@@ -132,7 +133,7 @@ Every extracted field has a status:
 Approval freezes a fingerprinted snapshot. Approved documents are locked and are the only ones exported.
 
 ## Commands
-    npm test                                  # 237 tests (one recovery test is timing-sensitive, see v0.6.0 notes)
+    npm test                                  # 244 tests (one recovery test is timing-sensitive, see v0.6.0 notes)
     node eval/stress.js demo/stress           # photo stress pack: right / flagged / silent, by kind of damage
     npm run check                             # every file parses (no extra packages) (the server test needs poppler + tesseract)
     npm run catalog                           # rebuild data/catalog.csv (dataset in ./dataset, not in git)
@@ -177,7 +178,7 @@ The archive holds documents and password hashes: keep it private. Restore only g
     node scripts/purge.js --older-than 365            # shows what would be deleted
     node scripts/purge.js --older-than 365 --apply    # deletes it for good
 
-**Deploying.** A `Dockerfile`, `.dockerignore` and a GitHub Actions workflow are included but **have never been built or run** (Docker and GitHub were not available during development). Build the image, mount a persistent volume at `/data`, create the first user with `docker run --rm -it -v <volume>:/data <image> node scripts/users.js add you@example.com admin`, and check `/healthz`. Run **one instance only**: documents are files on one disk and the document list and sign-in sessions live in that process's memory.
+**Deploying.** A `Dockerfile`, `.dockerignore`, a `render.yaml` and a GitHub Actions workflow are included but **have never been built or run** (Docker and GitHub were not available during development). For Render, follow [`docs/DEPLOY-RENDER.md`](docs/DEPLOY-RENDER.md). Anywhere else: build the image, mount a persistent volume at `/data`, create the first user with `docker run --rm -it -v <volume>:/data <image> node scripts/users.js add you@example.com admin` (or set `ADMIN_EMAIL` and `ADMIN_PASSWORD` for the first start), and check `/healthz`. Run **one instance only**: documents are files on one disk and the document list and sign-in sessions live in that process's memory.
 
 ## Against the build manual (v1.0)
 | Area (module) | State |

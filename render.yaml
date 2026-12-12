@@ -1,0 +1,37 @@
+# Render Blueprint: one web service built from the Dockerfile, with a persistent disk for documents and users.
+# Setup steps: docs/DEPLOY-RENDER.md
+#
+# Things here that are deliberate:
+# - plan: a persistent disk needs a paid instance (the free one has no disk, no shell, and sleeps after 15 minutes).
+#   1c-2g is $25/month. Measured on a local copy: PDFs and small photos peak near 340 MB, a 12 MP phone photo near
+#   390 MB, a 39 MP photo near 670 MB (almost all of it ImageMagick). The $7 plan, 0.5c-512mb, has 512 MB: fine for
+#   PDFs and ordinary photos, but a large photo can get the process killed. Change this line and redeploy to switch;
+#   the disk and its data stay.
+# - numInstances: 1 and one disk: documents are files on one disk and sign-in sessions live in the process's memory.
+#   Do not scale this service to more than one instance.
+# - autoDeployTrigger "off": every deploy restarts the service (a few seconds down, everyone signed out), so deploy by
+#   hand with "Manual Deploy" and not in the middle of a demo. Quoted because a bare off is read by YAML as false.
+# - region: frankfurt is the nearest Render region to Kampala. It cannot be changed after the service is created.
+services:
+  - type: web
+    name: logistics-intake
+    runtime: docker
+    plan: 1c-2g
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    autoDeployTrigger: "off"
+    numInstances: 1
+    envVars:
+      - key: PORT
+        value: "10000"
+      # Render asks for these two when the Blueprint is created. They are only used when there are no users yet.
+      # After you have signed in once, delete ADMIN_PASSWORD from the service's Environment tab.
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+    disk:
+      name: intake-data
+      mountPath: /data
+      sizeGB: 2
